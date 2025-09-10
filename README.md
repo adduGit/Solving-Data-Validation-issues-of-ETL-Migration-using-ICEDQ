@@ -25,7 +25,7 @@ To ensure reliable and automated data validation, we chose ICEDQ because it:
 
 **My Approach/What I did:**
 1. Configured the data bases to the ICEDQ Tool via its 'Administrator' section, that helps with configurations and credentials setup
-2. Created 'rules' on IECDQ under 'Audit' section - this stands as official test runs for the data tables chosen for testing
+2. Created 'rules' on ICEDQ under 'Audit' section - this stands as official test runs for the data tables chosen for testing
 3. Highlighted key fields that are business -critical and eventually created end-to-end data validation for an entire load for every data table loaded
 4. Used reconciliation checks that performs row count checks, column level checks on datatypes, formats, length, transformations, duplicates and junk data insertion, if any. Also added business logic validations for totals, aggregation and references using 'Expressions' and 'SQL Editor'
 5. Then created regression packs for sequential end-to-end testing for each module/layer of loads, maintaining modularity in the system.
